@@ -8,6 +8,7 @@ A collection for the CPU09CMI ported software.
  A/BASIC,   v1.4:6 - FLEX9
  A/BASIC,   v1.5:0 - FLEX9
  BootCPM,   FLEXCMI disk with CPM.CMD
+ CMI-DIAG,  RAM, Disk + Customized TSC 6809 FLEX Diagnostics
  CPM22v1_0, CPM disk
  CRASMB,    Lloyd IO. 
  DYNAMITE,  disassembler disk. 
@@ -22,6 +23,7 @@ A collection for the CPU09CMI ported software.
  RBASIC,    Micronics Enhanced BASIC. 
  SBBASIC,   Palo Alto BASIC, no disk IO.
  SPELL,     Palm Beach Sofware.
+ UTILS-2,   COPY99, DO, FLC, ZAP
  XASM,      a collection cross-assemblers.
 
  * MiniFLEX & MSDOS read > Tranfer. 
@@ -53,8 +55,7 @@ A collection for the CPU09CMI ported software.
  Pascal-v392, Lucidata V3.9.2 pascal compiler
  Pascal-v393, Lucidata V3.9.3 pascal compiler
  Prose,       A Text Formatter
- UTILS-2,     COPY99, DO, FLC, ZAP
-
+ 
  
 * mc6839_FP-ROM.zip, MC6839 floating point rom.
 
