@@ -40,4 +40,11 @@ From diskdriver "cmi_io2c" and "cmi_io3c" and up it also uses the cable select.
 04-09-2026
    Latest version '(Uni)FLEX.EXE'.
 
+26-12-2026
+   '(Uni)FLEX.EXE' 
+   Solved loader selection bug.
+   The (Uni)FLEX.EXE contains a UX compression routine 
+   that the virus scanner might flag as a virus.
+   However, the software is completely free of viruses.
+
 CdeJ

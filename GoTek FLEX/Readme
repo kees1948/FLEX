@@ -124,6 +124,14 @@ You can rename the IMA part 'Boot09name' in a FLEX disk name.
 17-11-2026
   Update software on all IMA's.
 
+26-12-2026
+   '(Uni)FLEX.EXE' 
+   Solved loader selection bug.
+   The (Uni)FLEX.EXE contains a UX compression routine 
+   that the virus scanner might flag as a virus.
+   However, the software is completely free of viruses.
+
+
 Note:
     If you are on cmi_sbug version 1.1 you can boot 
     and use the FLEXCMI images, but only on a straight cable.
